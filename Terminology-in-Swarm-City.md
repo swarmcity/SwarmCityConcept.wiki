@@ -2,4 +2,4 @@
 
 **ethereum account** = publicKey + privateKey
 
-**client **= device with deviceID
+**client ** = device with deviceID
